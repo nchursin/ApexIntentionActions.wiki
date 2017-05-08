@@ -6,7 +6,7 @@
 * [`class`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#class)
 * [`classHeader`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#classheader)
 * [`const`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#const)
-* [`database_saveresult`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#database_saveresult)
+* [`datasaveresult`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#datasaveresult)
 * [`debug`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#debug)
 * [`debugErr`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#debugerr)
 * [`dynSoql`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#dynsoql)
@@ -101,7 +101,7 @@ Example code:
 
 
 
-#### database_saveresult
+#### datasaveresult
 Example code: 
 
 ``` 
