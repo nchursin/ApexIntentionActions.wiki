@@ -427,9 +427,9 @@ Example code:
 
 ```
 List<SObject> sObjectList = [SELECT Id, Name,  
-											FROM SObject 
-											WHERE Id =:sObjId
-										];
+					FROM SObject 
+					WHERE Id =:sObjId
+				];
 
 ```
 
@@ -440,9 +440,9 @@ Example code:
 
 ```
 Map<Id, SObject> sObjectMap = new Map<Id, SObject>([SELECT Id, Name,  
-														FROM SObject 
-														WHERE Id =:sObjId
-													]);
+							FROM SObject 
+							WHERE Id =:sObjId
+						]);
 
 ```
 
