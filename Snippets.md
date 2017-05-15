@@ -48,6 +48,8 @@
 
 
 #### addMess
+Description: Add Apex Page Message from Errors
+
 Example code: 
 
 ``` ApexPages.addMessage(new ApexPages.message(ApexPages.Severity.ERROR, result.getErrors()[0].getMessage())); ```
@@ -55,6 +57,8 @@ Example code:
 
 
 #### asse
+Description: Assert Equals
+
 Example code: 
 
 ``` System.assertEquals(expected, actual); ```
@@ -62,6 +66,8 @@ Example code:
 
 
 #### assne
+Description: Assert Not Equals
+
 Example code: 
 
 ``` System.assertNotEquals(expected, actual); ```
@@ -69,6 +75,8 @@ Example code:
 
 
 #### class
+Description: New Class Signature
+
 Example code: 
 
 ``` 
@@ -80,6 +88,8 @@ public class ClassName {
 
 
 #### classHeader
+Description: Class Header for Java Docs
+
 Example code: 
 
 ``` 
@@ -95,6 +105,8 @@ Example code:
 
 
 #### const
+Description: Private Static Variable
+
 Example code: 
 
 ``` public static final String NAME = 'VALUE'; ```
@@ -102,6 +114,8 @@ Example code:
 
 
 #### datasaveresult
+Description: Save Result with iteration
+
 Example code: 
 
 ``` 
@@ -127,6 +141,8 @@ for (Database.SaveResult sr : srList) {
 
 
 #### debug
+Description: System debug
+
 Example code: 
 
 ``` System.debug('object >>> ' + object); ```
@@ -134,6 +150,8 @@ Example code:
 
 
 #### debugErr
+Description: System debug with log level Error
+
 Example code:
 
 ``` System.debug(loggingLevel.Error, 'object >>> ' + object); ```
@@ -141,6 +159,8 @@ Example code:
 
 
 #### dynSoql
+Description: Dynamic Query with all the Fields
+
 Example code:
 
 ``` 
@@ -156,6 +176,8 @@ List<sObjectName> sObjectList = (List<sObjectName>) Database.query(query);
 
 
 #### else
+Description: Else clause
+
 Example code:
 
 ``` 
@@ -167,6 +189,8 @@ else {
 
 
 #### elseif
+Description: Else If clause
+
 Example code:
 
 ``` 
@@ -178,6 +202,8 @@ else if (Condition) {
 
 
 #### for
+Description: Traditional FOR loop
+
 Example code: 
 
 ```
@@ -189,6 +215,8 @@ for(Integer i = 0; i < sObjectList.size(); i++) {
 
 
 #### foreeach
+Description: Iterator-based FOR loop
+
 Example code: 
 
 ```
@@ -200,6 +228,8 @@ for(sObject sObj: sObjList) {
 
 
 #### getParameter
+Description: Get Paramater from Current Page
+
 Example code: 
 
 ```
@@ -209,6 +239,8 @@ String sObjId = ApexPages.currentPage().getParameters().get('Id');
 
 
 #### if
+Description: Simple IF Condition
+
 Example code: 
 
 ```
@@ -220,6 +252,8 @@ if(condition) {
 
 
 #### ifIsBlank
+Description: IF Condition with String isBlank
+
 Example code: 
 
 ```
@@ -231,6 +265,8 @@ if(String.isBlank(str)) {
 
 
 #### ifIsNotBlank
+Description: IF Condition with String isNotBlank
+
 Example code: 
 
 ```
@@ -242,6 +278,8 @@ if(String.isNotBlank(str)) {
 
 
 #### ifelse
+Description: Simple IF ELSE Condition
+
 Example code: 
 
 ```
@@ -255,6 +293,8 @@ if(condition) {
 
 
 #### interface
+Description: Interface
+
 Example code: 
 
 ```
@@ -266,6 +306,8 @@ interface IInterfaceName {
 
 
 #### isBlank
+Description: String isBlank
+
 Example code: 
 
 ```
@@ -275,6 +317,8 @@ String.isBlank(str)
 
 
 #### isNotBlank
+Description: String isNotBlank
+
 Example code: 
 
 ```
@@ -284,6 +328,8 @@ String.isNotBlank(str)
 
 
 #### jsonDeserialize
+Description: Deserialize JSON to object
+
 Example code: 
 
 ```
@@ -293,6 +339,8 @@ Object object = (Object) JSON.deserialize(json, Object.class);
 
 
 #### jsonDeserializeStrict
+Description: Deserialize JSON to object (strict)
+
 Example code: 
 
 ```
@@ -302,6 +350,8 @@ Object object = (Object) JSON.deserializeStrict(json, Object.class);
 
 
 #### jsonDeserializeUntyped
+Description: Deserialize JSON to object (untyped)
+
 Example code: 
 
 ```
@@ -311,6 +361,8 @@ Object object = JSON.deserializeUntyped(json);
 
 
 #### jsonSerialize
+Description: Serialize object to JSON
+
 Example code: 
 
 ```
@@ -320,6 +372,8 @@ String json = JSON.serialize(object);
 
 
 #### methodHeader
+Description: Method Header for Java Docs
+
 Example code: 
 
 ```
@@ -334,6 +388,8 @@ Example code:
 
 
 #### newArr
+Description: Instantiate a new Array
+
 Example code: 
 
 ```
@@ -343,6 +399,8 @@ SObject[] sObjects = new SObject[]{};
 
 
 #### newList
+Description: Instantiate a new List
+
 Example code: 
 
 ```
@@ -352,6 +410,8 @@ List<SObject> sObjectList = new List<SObject>();
 
 
 #### newMap
+Description: Instantiate a new Map
+
 Example code: 
 
 ```
@@ -361,6 +421,8 @@ Map<Id, SObject> sObjectMap = new Map<Id, SObject>();
 
 
 #### newObj
+Description: Instantiate a new Object
+
 Example code: 
 
 ```
@@ -370,6 +432,8 @@ Object variable = new Object();
 
 
 #### newSet
+Description: Instantiate a new Set
+
 Example code: 
 
 ```
@@ -379,6 +443,8 @@ Set<SObject> sObjectSet = new Set<SObject>();
 
 
 #### pm
+Description: Method
+
 Example code: 
 
 ```
@@ -390,6 +456,8 @@ private void MethodName(Type param) {
 
 
 #### prop
+Description: Property
+
 Example code: 
 
 ```
@@ -399,6 +467,8 @@ public String variable;
 
 
 #### psm
+Description: Static Method
+
 Example code: 
 
 ```
@@ -410,6 +480,8 @@ private static void MethodName(Type param) {
 
 
 #### soql
+Description: SOQL query
+
 Example code: 
 
 ```
@@ -423,6 +495,8 @@ Example code:
 
 
 #### soqlList
+Description: New List from SOQL
+
 Example code: 
 
 ```
@@ -436,6 +510,8 @@ List<SObject> sObjectList = [SELECT Id, Name,
 
 
 #### soqlMap
+Description: New Map from SOQL
+
 Example code: 
 
 ```
@@ -449,6 +525,8 @@ Map<Id, SObject> sObjectMap = new Map<Id, SObject>([SELECT Id, Name,
 
 
 #### sp
+Description: Database Set Savepoint
+
 Example code: 
 
 ```
@@ -458,6 +536,8 @@ Savepoint sp = Database.setSavepoint();
 
 
 #### throw
+Description: Throw New Exception
+
 Example code: 
 
 ```
@@ -467,6 +547,8 @@ throw new Exception(parameters);
 
 
 #### trycatch
+Description: Simple TRY CATCH Condition
+
 Example code: 
 
 ```
@@ -480,6 +562,8 @@ try {
 
 
 #### trycatchSavepoint
+Description: Simple TRY CATCH Condition with savepoint and rollback
+
 Example code: 
 
 ```
@@ -495,6 +579,8 @@ try {
 
 
 #### while
+Description: While Loop
+
 Example code: 
 
 ```
