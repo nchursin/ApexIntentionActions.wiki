@@ -1,5 +1,3 @@
-# Customization
-
 ## Key preferences
 
 To check the default key bindings use `Preferences: Apex Intention Actions Key Bindings – Default`. 

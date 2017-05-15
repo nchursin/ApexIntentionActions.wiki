@@ -1,5 +1,3 @@
-# Snippets
-
 * [`addMess`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#addmess)
 * [`asse`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#asse)
 * [`assne`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#assne)
