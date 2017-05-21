@@ -2,7 +2,7 @@
 * [Add getter](https://github.com/nchursin/ApexIntentionActions/wiki/Add-getter)
 * [Add setter](https://github.com/nchursin/ApexIntentionActions/wiki/Add-setter)
 * [Add getter and setter](https://github.com/nchursin/ApexIntentionActions/wiki/Add-getter-setter)
-* Add constructor parameter
+* [Add constructor parameter](https://github.com/nchursin/ApexIntentionActions/wiki/Add-constructor-parameter)
 * Add { get; set; }
 
 ## Class Actions
