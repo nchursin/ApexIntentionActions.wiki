@@ -5,10 +5,28 @@ __Add { get; set; }__ can be performed on a line which defines a property, but d
 ```
 
 ## Code generation
-The action will simply add `{ get; set; }` to the end of line replacing `;`.
+The action will simply add `{ public get; public set; }` to the end of line replacing `;`.
 For line `public Boolean boolProperty;` the following method will be created:
 ```apex
+public Boolean boolProperty { public get; public set; }
+```
+
+## Customization
+By default this action will mention access level for `{ get; set; }` like this:
+```apex
+public Boolean boolProperty { public get; public set; }
+```
+And allow you to change access level the *snippet way*
+
+But you can turn it off to make `{ get; set; }` inherit access level of the property:
+```apex
 public Boolean boolProperty { get; set; }
+```
+To do this use `Preferences: Apex Intention Actions – User` command and change the `generate_access_get_set` to false:
+```
+...
+"generate_access_get_set": false,
+...
 ```
 
 ## Hotkey
