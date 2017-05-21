@@ -1,5 +1,5 @@
 ## Properties Actions
-* Add getter
+* [Add getter](https://github.com/nchursin/ApexIntentionActions/wiki/Add-getter)
 * Add setter
 * Add getter and setter
 * Add constructor parameter
