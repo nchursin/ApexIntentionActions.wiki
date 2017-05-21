@@ -1,7 +1,7 @@
-__[Home](https://github.com/nchursin/ApexIntentionActions/wiki)__
+**[Home](/nchursin/ApexIntentionActions/wiki)**
 
-__[Snippets](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets)__
+**[Snippets](/nchursin/ApexIntentionActions/wiki/Snippets)**
 
-__[Intention Actions](https://github.com/nchursin/ApexIntentionActions/wiki/Intention-Actions)__
+**[Intention Actions](/nchursin/ApexIntentionActions/wiki/Intention-Actions)**
 
-__[Customization](https://github.com/nchursin/ApexIntentionActions/wiki/Customization)__
+**[Customization](/nchursin/ApexIntentionActions/wiki/Customization)**
