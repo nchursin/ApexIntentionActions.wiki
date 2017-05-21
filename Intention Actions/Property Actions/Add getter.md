@@ -1,0 +1,16 @@
+__Add getter__ can be performed on a line which defines a property, but doesn't have `{ get; set; }`. Also there shouldn't be any getter defined already. E.g.
+```
+	public Boolean boolProperty;
+```
+The action will create the following code:
+```
+public /*(static if prop is static)*/ <PropertyType> get<PropertyName>(){
+	return this.propertyName; // (this will only resent for non-static properties)
+}
+```
+For line `public Boolean boolProperty;` the following method will be created:
+```
+public Boolean getBoolProperty() {
+	return this.boolProperty;
+}
+```
