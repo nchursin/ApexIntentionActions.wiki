@@ -1,7 +1,10 @@
+## Description
 __Add getter__ can be performed on a line which defines a property, but doesn't have `{ get; set; }`. Also there shouldn't be any getter defined already. E.g.
 ```
 	public Boolean boolProperty;
 ```
+
+## Code generation
 The action will create the following code:
 ```
 public /*(static if prop is static)*/ <PropertyType> get<PropertyName>(){
@@ -14,3 +17,6 @@ public Boolean getBoolProperty() {
 	return this.boolProperty;
 }
 ```
+
+## Hotkey
+Default keyboard shortcut for this action is `Ctrl+M, G` (`⌘+M, G` on Mac).
