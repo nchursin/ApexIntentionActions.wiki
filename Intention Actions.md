@@ -7,7 +7,7 @@
 
 ## Class Actions
 * [Add constructor](https://github.com/nchursin/ApexIntentionActions/wiki/Add-constructor)
-* Add initializer
+* [Add initializer](https://github.com/nchursin/ApexIntentionActions/wiki/Add-initializer)
 * Add both constructor and initializer
 
 ## Method/constructor actions
