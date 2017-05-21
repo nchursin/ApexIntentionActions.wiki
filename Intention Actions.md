@@ -6,7 +6,7 @@
 * [Add { get; set; }](https://github.com/nchursin/ApexIntentionActions/wiki/Add-get-set)
 
 ## Class Actions
-* Add constructor
+* [Add constructor](https://github.com/nchursin/ApexIntentionActions/wiki/Add-constructor)
 * Add initializer
 * Add both constructor and initializer
 
