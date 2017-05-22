@@ -1,13 +1,11 @@
 ## Key preferences
 
-To check the default key bindings use `Preferences: Apex Intention Actions Key Bindings – Default`. 
-
-To override default keybindings use `Preferences: Apex Intention Actions Key Bindings – User`.
+To edit keybindings use `Preferences: Apex Intention Actions Key Bindings`.
 
 
 ## Action panel
 
-To change the style of the action panel use `Preferences: Apex Intention Actions – User`.
+To change the style of the action panel use `Preferences: Apex Intention Actions`.
 
 There are 2 styles for action panel.
 

@@ -22,7 +22,7 @@ But you can turn it off to make `{ get; set; }` inherit access level of the prop
 ```apex
 public Boolean boolProperty { get; set; }
 ```
-To do this use `Preferences: Apex Intention Actions – User` command and change the `generate_access_get_set` to false:
+To do this use `Preferences: Apex Intention Actions` command and change the `generate_access_get_set` to false:
 ```
 ...
 "generate_access_get_set": false,
