@@ -1,46 +1,46 @@
-* [`addMess`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#addmess)
-* [`asse`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#asse)
-* [`assne`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#assne)
-* [`class`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#class)
-* [`classHeader`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#classheader)
-* [`const`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#const)
-* [`datasaveresult`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#datasaveresult)
-* [`debug`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#debug)
-* [`debugErr`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#debugerr)
-* [`dynSoql`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#dynsoql)
-* [`else`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#else)
-* [`elseif`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#elseif)
-* [`for`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#for)
-* [`foreeach`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#foreeach)
-* [`getParameter`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#getparameter)
-* [`if`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#if)
-* [`ifIsBlank`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#ifisblank)
-* [`ifIsNotBlank`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#ifisnotblank)
-* [`ife`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#ife)
-* [`interface`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#interface)
-* [`isBlank`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#isblank)
-* [`isNotBlank`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#isnotblank)
-* [`jsonDeserialize`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#jsondeserialize)
-* [`jsonDeserializeStrict`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#jsondeserializestrict)
-* [`jsonDeserializeUntyped`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#jsondeserializeuntyped)
-* [`jsonSerialize`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#jsonserialize)
-* [`methodHeader`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#methodheader)
-* [`newArr`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newarr)
-* [`newList`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newlist)
-* [`newMap`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newmap)
-* [`newObj`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newobj)
-* [`newSet`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newset)
-* [`pm`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#pm)
-* [`prop`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#prop)
-* [`psm`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#psm)
-* [`soql`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#soql)
-* [`soqlList`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#soqllist)
-* [`soqlMap`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#soqlmap)
-* [`sp`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#sp)
-* [`throw`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#throw)
-* [`tryCatch`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#trycatch)
-* [`tryCatchSavepoint`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#trycatchsavepoint)
-* [`while`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#while)
+* [`addMess`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#addmess) - Add Apex Page Message from Errors
+* [`asse`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#asse) - Assert Equals
+* [`assne`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#assne) - Assert Not Equals
+* [`class`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#class) - New Class Signature
+* [`classHeader`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#classheader) - Class Header for Java Docs
+* [`const`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#const) - Private Static Variable
+* [`datasaveresult`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#datasaveresult) - Save Result with iteration
+* [`debug`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#debug) - System debug
+* [`debugErr`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#debugerr) - System debug with log level Error
+* [`dynSoql`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#dynsoql) - Dynamic Query with all the Fields
+* [`else`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#else) - Else clause
+* [`elseif`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#elseif) - Else If clause
+* [`for`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#for) - Traditional FOR loop
+* [`foreeach`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#foreeach) - Iterator-based FOR loop
+* [`getParameter`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#getparameter) - Get Paramater from Current Page
+* [`if`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#if) - Simple IF Condition
+* [`ifIsBlank`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#ifisblank) - IF Condition with String isBlank
+* [`ifIsNotBlank`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#ifisnotblank) - IF Condition with String isNotBlank
+* [`ife`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#ife) - Simple IF ELSE Condition
+* [`interface`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#interface) - Interface
+* [`isBlank`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#isblank) - String isBlank
+* [`isNotBlank`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#isnotblank) - String isNotBlank
+* [`jsonDeserialize`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#jsondeserialize) - Deserialize JSON to object
+* [`jsonDeserializeStrict`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#jsondeserializestrict) - Deserialize JSON to object (strict)
+* [`jsonDeserializeUntyped`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#jsondeserializeuntyped) - Deserialize JSON to object (untyped)
+* [`jsonSerialize`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#jsonserialize) - Serialize object to JSON
+* [`methodHeader`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#methodheader) - Method Header for Java Docs
+* [`newArr`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newarr) - Instantiate a new Array
+* [`newList`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newlist) - Instantiate a new List
+* [`newMap`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newmap) - Instantiate a new Map
+* [`newObj`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newobj) - Instantiate a new Object
+* [`newSet`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#newset) - Instantiate a new Set
+* [`pm`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#pm) - Method
+* [`prop`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#prop) - Property
+* [`psm`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#psm) - Static Method
+* [`soql`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#soql) - SOQL query
+* [`soqlList`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#soqllist) - New List from SOQL
+* [`soqlMap`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#soqlmap) - New Map from SOQL
+* [`sp`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#sp) - Database Set Savepoint
+* [`throw`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#throw) - Throw New Exception
+* [`tryCatch`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#trycatch) - Simple TRY CATCH Condition
+* [`tryCatchSavepoint`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#trycatchsavepoint) - Simple TRY CATCH Condition with savepoint and rollback
+* [`while`](https://github.com/nchursin/ApexIntentionActions/wiki/Snippets#while) - While Loop
 
 ### Code Examples
 
