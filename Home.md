@@ -11,6 +11,10 @@ but too lazy to code it yourself
 ## Why should I use them?
 Just because they will save you some time. You don't need to write getters or setters yourself, you don't need to add a simple constructor parameter or method overload manually. Just use intention action from menu or do it even faster with a keyboard shortcut!
 
+## Demo!
+
+![Class manipulation demo](https://github.com/nchursin/resources/blob/master/ApexIntentionActions/class.gif?raw=true)
+
 ## How can I install the plugin?
 
 Check [here](/nchursin/ApexIntentionActions/wiki/Installation)!
