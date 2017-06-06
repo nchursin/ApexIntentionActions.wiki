@@ -1,23 +1,18 @@
-## From [Package Control](https://packagecontrol.io/installation)
-Right now the request to the Package Control repository is being validated. I suspect the plugin appear in Package Control before this June (2017). 
-
-You can check on how things go [here](https://github.com/wbond/package_control_channel/pull/6289).
-
-## From repository via Package Control
-
-**ATTENTION!** This way of installation will be removed once we get into Package Control main repository.
+## From Package Control
 
 This requires [Package Control](https://packagecontrol.io/installation) to be installed.
 
-0. Remove the package if you have installed it manually previously.
-1. Use `Package Control: Add Repository` command. Paste this repository URL.
-2. Use `Package Control: Install Package`.
-3. Search for `ApexIntentionActions`. Hit `Enter` when you find it.
+0. Remove the package if you have installed it manually or through repository previously.
+1. Run `Package Control: Install Package` command
+	- [Running commands from Sublime Text](http://docs.sublimetext.info/en/latest/extensibility/command_palette.html)
+2. Search for `Apex Intention Actions`
+3. Hit `Enter`
+
 
 ## Manual
 
 I do NOT reccomend this way of installation because you want get updates automatically, but if you like...
 
-1. Download [a release](https://github.com/nchursin/ApexIntentionActions/releases "Releases page"). Rename it to `Apex Intention Actions.sublime-package`
-2. Copy the Sublime package file to your Sublime Text Packages folder. To find it use `Package Control -> List Packages` on any of the installed package.
+1. Download [a release](https://github.com/nchursin/ApexIntentionActions/releases "Releases page"). 
+2. Unzip it to your packages folder.
 3. Restart Sublime if needed.
